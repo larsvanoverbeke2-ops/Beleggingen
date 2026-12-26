@@ -6,14 +6,12 @@ Open `index.html` in je browser. Er is geen installatie, account of server nodig
 
 ## Wat je kunt doen
 
-- **Importeer** rekeningoverzichten als PDF (zoals die van Lightyear) of CSV-bestanden van je broker. Sleep ze op de pagina. Een transactie die er al is, komt er niet dubbel bij, dus overlappende overzichten zijn geen probleem.
-- Herkent de app de kolommen van een CSV niet, dan kies je ze zelf.
-- Zie per maand de **TOB** per tarief, met het bedrag (belastbare grondslag) en de taks die je in MyMinfin invult, en de **termijn**: de laatste werkdag van de tweede maand erna. Vink een maand af als je ze betaald hebt.
-- Kies per product het **soort product** en dus het tarief. Bekende fondsen staan juist, de rest raadt de app en vraagt je om het na te kijken.
-- Vink aan welke **broker** de TOB zelf inhoudt. Die transacties tellen dan niet mee.
+- **Transacties:** al je aankopen, verkopen en dividenden in een lijst, met de TOB en de TOB-status van elke transactie. Filter op type, periode of ticker. Wijzig of verwijder een transactie met de knoppen rechts.
+- **Importeren:** sleep rekeningoverzichten als PDF (zoals die van Lightyear) of CSV-bestanden van je broker op de pagina. Een transactie die er al is, komt er niet dubbel bij. Herkent de app de kolommen van een CSV niet, dan kies je ze zelf.
+- **Meerwaarden:** de meerwaardebelasting vanaf 2026 volgens FIFO, met de jaarlijkse vrijstelling en het fotomoment van 31/12/2025. Daaronder je open posities met de gemiddelde aankoopprijs.
+- **TOB Tracker:** per maand de belastbare grondslag en de TOB per tarief, zoals je ze in MyMinfin invult, met de termijn. Vink een maand af als je ze betaald hebt. Kies per product de TOB-categorie en vink aan welke broker de TOB zelf inhoudt.
 - Bedragen in dollar of een andere munt rekent de app om met de wisselkoers van de **Europese Centrale Bank** van die dag.
-- Zie je **posities** met de gemiddelde aankoopprijs, je dividenden en het resultaat van verkopen.
-- Voeg transacties zelf toe of pas ze aan, exporteer alles als **CSV**, en maak een **back-up**.
+- Exporteer alles als **CSV** en maak een **back-up**.
 
 ## Tarieven (december 2026)
 

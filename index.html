@@ -5,21 +5,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beleggingen: TOB en transacties</title>
-<link rel="stylesheet" href="style.css?v=20261226a">
+<link rel="stylesheet" href="style.css?v=20261226b">
 </head>
 <body>
-<header id="kop">
-  <div><h1>Beleggingen</h1><p>Je aankopen, verkopen en beurstaks (TOB) per maand. Alles blijft op dit toestel.</p></div>
+<header id="kop"><div class="wrap">
+  <div><h1>Beleggingen</h1><p>Transacties, meerwaarden en beurstaks (TOB). Alles blijft op dit toestel.</p></div>
+  <div class="knoppen"><button class="knop" id="importeer">Importeren</button><button class="knop prim" id="nieuw">+ Transactie toevoegen</button></div>
+</div></header>
+<div class="wrap">
+  <nav id="segment" role="tablist"><button data-tab="tx">Transacties</button><button data-tab="mw">Meerwaarden</button><button data-tab="tob">TOB Tracker</button></nav>
   <div id="kaarten"></div>
-</header>
-<nav id="tabs" role="tablist">
-  <button data-tab="tob">TOB per maand</button><button data-tab="tx">Transacties</button><button data-tab="pos">Posities</button><button data-tab="prod">Producten</button><button data-tab="imp">Importeren</button>
-</nav>
-<main id="inhoud"></main>
+  <main id="inhoud"></main>
+</div>
 <p id="melding" role="status"></p>
+<dialog id="impvenster"><div id="impinhoud"></div></dialog>
 <dialog id="venster"><form method="dialog" id="vorm"></form></dialog>
-<script src="js/tob.js?v=20261226a"></script>
-<script src="js/lezen.js?v=20261226a"></script>
-<script src="js/app.js?v=20261226a"></script>
+<script src="js/tob.js?v=20261226b"></script>
+<script src="js/lezen.js?v=20261226b"></script>
+<script src="js/app.js?v=20261226b"></script>
 </body>
 </html>
