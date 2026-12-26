@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!-- Verhoog ?v= bij elke wijziging, anders gebruikt de browser soms nog oude bestanden. -->
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beleggingen: TOB en transacties</title>
+<link rel="stylesheet" href="style.css?v=20261226a">
+</head>
+<body>
+<header id="kop">
+  <div><h1>Beleggingen</h1><p>Je aankopen, verkopen en beurstaks (TOB) per maand. Alles blijft op dit toestel.</p></div>
+  <div id="kaarten"></div>
+</header>
+<nav id="tabs" role="tablist">
+  <button data-tab="tob">TOB per maand</button><button data-tab="tx">Transacties</button><button data-tab="pos">Posities</button><button data-tab="prod">Producten</button><button data-tab="imp">Importeren</button>
+</nav>
+<main id="inhoud"></main>
+<p id="melding" role="status"></p>
+<dialog id="venster"><form method="dialog" id="vorm"></form></dialog>
+<script src="js/tob.js?v=20261226a"></script>
+<script src="js/lezen.js?v=20261226a"></script>
+<script src="js/app.js?v=20261226a"></script>
+</body>
+</html>
